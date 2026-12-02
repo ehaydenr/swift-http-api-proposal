@@ -17,8 +17,8 @@ public import NetworkTypes
 extension HTTPServerCapability {
     /// A capability for request contexts that expose the HTTP version used for the
     /// connection a request arrived on.
-    public protocol HTTPVersionInfo: RequestContext, ~Copyable, ~Escapable {
+    public protocol HTTPVersion: RequestContext, ~Copyable, ~Escapable {
         /// The HTTP version used for this request
-        var httpVersion: HTTPVersion { get }
+        var httpVersion: NetworkTypes.HTTPVersion { get }
     }
 }

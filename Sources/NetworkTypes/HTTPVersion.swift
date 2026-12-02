@@ -14,8 +14,7 @@
 /// Representation of an HTTP version.
 public struct HTTPVersion: Sendable, Hashable {
     private enum Representation: UInt8, Sendable, Hashable {
-        case http1_0
-        case http1_1
+        case http1
         case http2
         case http3
     }
@@ -26,14 +25,9 @@ public struct HTTPVersion: Sendable, Hashable {
         self.representation = representation
     }
 
-    /// HTTP/1.0, as defined in RFC 1945.
-    public static var http1_0: HTTPVersion {
-        .init(.http1_0)
-    }
-
-    /// HTTP/1.1, as defined in RFC 9112.
-    public static var http1_1: HTTPVersion {
-        .init(.http1_1)
+    /// HTTP/1, covering both HTTP/1.0 (RFC 1945) and HTTP/1.1 (RFC 9112).
+    public static var http1: HTTPVersion {
+        .init(.http1)
     }
 
     /// HTTP/2, as defined in RFC 9113.
@@ -50,8 +44,7 @@ public struct HTTPVersion: Sendable, Hashable {
 extension HTTPVersion: CustomStringConvertible {
     public var description: String {
         switch self.representation {
-        case .http1_0: "HTTP/1.0"
-        case .http1_1: "HTTP/1.1"
+        case .http1: "HTTP/1"
         case .http2: "HTTP/2"
         case .http3: "HTTP/3"
         }

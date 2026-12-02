@@ -29,7 +29,7 @@ extension HTTPServerCapability {
 extension TestClientAndServer.HTTPRequestContext: HTTPServerCapability.ConnectionInfo {}
 
 @available(anyAppleOS 27.0, *)
-extension TestClientAndServer.HTTPRequestContext: HTTPServerCapability.HTTPVersionInfo {}
+extension TestClientAndServer.HTTPRequestContext: HTTPServerCapability.HTTPVersion {}
 
 @available(anyAppleOS 27.0, *)
 extension TestClientAndServer {

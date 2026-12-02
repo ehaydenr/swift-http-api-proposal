@@ -36,7 +36,7 @@ final class TestClientAndServer: HTTPClient, HTTPServer {
         init(
             remoteAddress: String? = nil,
             localAddress: String? = nil,
-            httpVersion: HTTPVersion = .http1_1
+            httpVersion: HTTPVersion = .http1
         ) {
             self.remoteAddress = remoteAddress
             self.localAddress = localAddress
