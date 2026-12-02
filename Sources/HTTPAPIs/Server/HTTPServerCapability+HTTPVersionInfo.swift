@@ -13,7 +13,7 @@
 
 public import NetworkTypes
 
-@available(anyAppleOS 26.0, *)
+@available(anyAppleOS 27.0, *)
 extension HTTPServerCapability {
     /// A capability for request contexts that expose the HTTP version used for the
     /// connection a request arrived on.
